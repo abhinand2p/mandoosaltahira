@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mandoos Al Tahira, books for every age</title>
+<meta name="description" content="Stories, novels and lives of the Companions for small children, teenagers and grown-ups, from Mandoos Al Tahira in the UAE.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 36'%3E%3Cpath d='M3 15C3 6 9 3 20 3s17 3 17 12zM3 18h34v15H3z' fill='%2317102b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#books">Skip to the books</a>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Mandoos Al Tahira, home"><svg viewBox="0 0 40 36" aria-hidden="true"><path d="M3 15C3 6 9 3 20 3s17 3 17 12h-12v-2h-10v2z"/><path d="M3 18h12v5h10v-5h12v15H3z"/></svg><span>Mandoos Al Tahira</span></a>
+  <nav id="menu" aria-label="Main"><a href="#age">Find by age</a><a href="#explore">Top picks</a><a href="#series">Khalti Moza</a><a href="#books">All books</a><a href="#contact">Contact</a></nav>
+  <button class="cartbtn" id="cartBtn" type="button"><span>Cart</span><b id="cartCount">0</b></button>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-copy">
+    <h1>Books for every age you’ll ever be</h1>
+    <p>Stories, novels and lives of the Companions, for small children, teenagers and grown-ups.</p>
+    <div class="row"><a class="btn" href="#age">Find a book by age</a><a class="btn white" href="#books">See all books</a></div>
+  </div>
+  <div class="wheel" id="wheel" role="group" aria-label="Top picks. Drag to turn."></div>
+</section>
+
+<section class="age" id="age">
+  <div class="wrap">
+    <h2 id="ageH">How old is the reader?</h2>
+    <div class="agegrid">
+      <div class="num" aria-hidden="true"><span id="num">9</span></div>
+      <div class="fan" id="fan"></div>
+    </div>
+    <div class="dial"><input type="range" id="dial" min="3" max="18" step="1" value="9" aria-labelledby="ageH"><div class="ticks" id="ticks" aria-hidden="true"></div></div>
+    <div class="agefoot"><p id="ageSay" aria-live="polite"></p><div class="row" id="ageGo"></div></div>
+  </div>
+</section>
+
+<section class="explore" id="explore" aria-label="Author's top picks">
+  <div class="pin" id="pin" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Top picks. Use the left and right arrow keys.">
+    <canvas id="gl" aria-hidden="true"></canvas><img id="glFallback" alt="" hidden>
+    <h2>The author’s top picks</h2>
+    <div class="cap">
+      <div aria-live="polite"><h3 id="capT"></h3><p id="capD"></p></div>
+      <div class="row"><button class="arrow" id="prev" type="button" aria-label="Previous book"><svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button class="btn" id="capBtn" type="button"></button><button class="arrow" id="next" type="button" aria-label="Next book"><svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div>
+      <p class="hint">Drag, scroll or use the arrow keys</p>
+    </div>
+  </div>
+</section>
+
+<section class="series" id="series">
+  <div class="wrap">
+    <div class="scard">
+      <div class="stxt"><h2>Meet Khalti Moza</h2><p lang="ar" dir="rtl" class="ar">مغامرات خالتي موزة</p>
+        <p>An auntie who never budges, a niece who asks why, and a goat who eats the evidence. Funny adventures from the Emirates for ages 8 to 11.</p>
+        <a class="btn" href="../index.html">Enter her world</a></div>
+      <img class="moza" src="../assets/moza.jpg" alt="Khalti Moza, a smiling woman in round glasses and an embroidered black abaya, in front of a wind tower" loading="lazy">
+      <div class="srow" id="srow"></div>
+    </div>
+  </div>
+</section>
+
+<section class="books" id="books">
+  <div class="wrap">
+    <div class="bhead"><h2>All books</h2>
+      <label class="search"><span class="vh">Search by title or story</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="q" type="search" placeholder="Try “falcon” or “garden”" autocomplete="off"></label></div>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter by age"></div>
+    <p class="count" id="count" role="status"></p>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn white" id="more" type="button">Show more books</button></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap"><blockquote id="quote">The first word revealed in the Qur'an was Iqra: Read. That has always stayed with me. I believe reading isn't just a necessity, it's an obligation, and I write so every child, whatever their background, finds a book worth answering that call.</blockquote>
+    <p><b>Tahira Wazir</b>, author and founder</p><a class="btn white" href="https://www.mandoosaltahira.com/about#our-story">Read our story</a></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap two">
+    <div><h2>Tell us what you thought</h2><p>Review a book, ask a question, or invite Tahira to your school. Messages go straight to her.</p>
+      <ul class="ways"><li><a href="https://wa.me/971509131013" rel="noopener">WhatsApp us</a></li><li><a href="mailto:tahira@mandoosaltahira.com">tahira@mandoosaltahira.com</a></li><li>Sharjah Publishing City Free Zone, UAE</li></ul></div>
+    <form id="form" novalidate>
+      <fieldset class="chips"><legend>What is it about?</legend><label><input type="radio" name="topic" value="Feedback on a book" checked><span>Feedback</span></label><label><input type="radio" name="topic" value="A question"><span>A question</span></label><label><input type="radio" name="topic" value="School or bookshop order"><span>School or bookshop</span></label><label><input type="radio" name="topic" value="Author visit"><span>Author visit</span></label></fieldset>
+      <div class="pair" id="fb"><div><label for="fBook">Which book?</label><select id="fBook"></select></div><fieldset class="stars"><legend>Your rating</legend><div id="rate"></div></fieldset></div>
+      <label for="fMsg">Your message</label><textarea id="fMsg" rows="4" maxlength="600" aria-describedby="fErr"></textarea>
+      <label for="fName">Your name</label><input id="fName" autocomplete="name">
+      <p class="err" id="fErr" role="alert"></p>
+      <div class="row"><button class="btn" type="submit">Send on WhatsApp</button><button class="btn white" type="button" id="byMail">Send by email</button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fcols">
+    <div><p class="flogo">Mandoos Al Tahira Edu</p><p lang="ar" dir="rtl" class="ar">مندوس الطاهرة للتعليم</p><p>Beautifully crafted books that inspire minds, nurture hearts and connect generations.</p></div>
+    <div><h3>Shop</h3><a href="#age">Find by age</a><a href="#books">All books</a><a href="../index.html">Khalti Moza</a><a href="https://www.mandoosaltahira.com/shipping">Shipping and returns</a></div>
+    <div><h3>Policies</h3><a href="https://www.mandoosaltahira.com/privacy">Privacy</a><a href="https://www.mandoosaltahira.com/cookies">Cookies</a><a href="https://www.mandoosaltahira.com/terms-of-use">Terms of use</a><a href="https://www.mandoosaltahira.com/copyright-intellectual-property-policy">Copyright and IP</a><a href="https://www.mandoosaltahira.com/licensing-permissions">Licensing</a></div>
+    <div><h3>Our promises</h3><a href="https://www.mandoosaltahira.com/accessibility-statement">Accessibility</a><a href="https://www.mandoosaltahira.com/safeguarding-policy">Safeguarding</a><a href="https://www.mandoosaltahira.com/cultural-content-statement">Cultural content</a><a href="https://www.mandoosaltahira.com/content-disclaimer">Content disclaimer</a><a href="https://www.mandoosaltahira.com/ai-disclosure">AI disclosure</a></div>
+    <div><h3>Follow us</h3><a href="https://www.instagram.com/mandoosaltahira">Instagram</a><a href="https://www.youtube.com/@mandoosaltahira">YouTube</a><a href="https://www.facebook.com/p/Mandoos-Al-Tahira-Edu-61596971997571/">Facebook</a><a href="https://x.com/mandoosaltahira">X</a></div>
+  </div>
+  <p class="legal">© 2026 Mandoos Al Tahira Edu FZE. All rights reserved. Sharjah Publishing City Free Zone. Media License No. 8688025. Trading License No. 4433392.01, National Media Authority, UAE.</p>
+</div></footer>
+
+<dialog id="quick" aria-labelledby="qT"><button class="x" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button><div class="qin" id="qin"></div></dialog>
+<dialog id="cart" aria-labelledby="cT"><div class="chead"><h2 id="cT">Your cart</h2><button class="x" type="button" data-close aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><div id="cBody"></div><div id="cFoot"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="covers.js"></script><script src="catalogue.js"></script><script src="app.js"></script><script src="explorer.js"></script>
+</body>
+</html>
