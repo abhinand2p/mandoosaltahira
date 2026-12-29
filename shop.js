@@ -97,7 +97,7 @@ $('#menu').onclick=()=>{$('#menu').classList.remove('open');$('#burger').setAttr
 
 /* ---------- reveal ---------- */
 if(!calm){ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
-  $$('[data-rv],.head,.cast,.feedtxt,.goat,.portrait,.six .two>div,#form,.cardside,.fcols>div').forEach(e=>{e.classList.add('rv');io.observe(e);e.addEventListener('transitionend',ev=>{if(ev.target===e&&ev.propertyName==='transform')e.classList.remove('rv','in');});}); }
+  $$('[data-rv],.head,.cast,.feedtxt,.goat,.bio,.six .two>div,#form,.cardside,.fcols>div').forEach(e=>{e.classList.add('rv');io.observe(e);e.addEventListener('transitionend',ev=>{if(ev.target===e&&ev.propertyName==='transform')e.classList.remove('rv','in');});}); }
 
 /* ---------- hero ---------- */
 { let s='';for(let x=126;x<316;x+=24)for(const y of [214,254])if(Math.abs(x-210)>30||y>214)s+=`<path d="m${x} ${y-8} 8 8-8 8-8-8z"/>`;for(const x of [48,372])for(const y of [176,214,252])s+=`<path d="m${x} ${y-10} 10 10-10 10-10-10z"/>`;$('#studs').innerHTML=s;
